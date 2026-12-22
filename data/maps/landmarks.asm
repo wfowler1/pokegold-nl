@@ -125,11 +125,11 @@ SlowpokeWellName:    db "SLOWPOKE<BSP>PUT@" ; "SLOWPOKE<BSP>WELL@"
 RadioTowerName:      db "RADIOTOREN@" ; "RADIO TOWER@"
 PowerPlantName:      db "ENERGIE<BSP>CENTRALE@" ; "POWER PLANT@"
 NationalParkName:    db "NATIONAAL<BSP>PARK@" ; "NATIONAL<BSP>PARK@"
-TinTowerName:        db "TINTOREN@" ; "TIN TOWER@"
+TinTowerName:        db "KLOKKEN<BSP>TOREN@" ; "TIN TOWER@"
 LighthouseName:      db "VUURTOREN@" ; "LIGHTHOUSE@"
 WhirlIslandsName:    db "DRAAIKOLK<BSP>EILAND@" ; "WHIRL<BSP>ISLANDS@"
 MtMortarName:        db "VIJZELBERG@" ; "MT.MORTAR"
-DragonsDenName:      db "DRAKENGROT@" ; "DRAGON'S<BSP>DEN"
+DragonsDenName:      db "DRAKENNEST@" ; "DRAGON'S<BSP>DEN"
 IcePathName:         db "IJSPAD@" ; "ICE PATH"
 NotApplicableName:   db "N/A@" ; unreferenced ; "オバケやしき" ("HAUNTED HOUSE") in Japanese
 PalletTownName:      db "PALLET TOWN@" ; "PALLET TOWN@"
@@ -148,7 +148,7 @@ MtMoonName:          db "MAANBERG@" ; "MT.MOON@"
 RockTunnelName:      db "ROTSTUNNEL@" ; "ROCK TUNNEL@"
 LavRadioTowerName:   db "LAV<BSP>RADIOTOREN@" ; "LAV<BSP>RADIO TOWER@"
 SilphCoName:         db "SILPH CO.@" ; "SILPH CO.@" unreferenced
-SafariZoneName:      db "SAFARI-ZONE@" ; "SAFARI ZONE@" ; unreferenced
+SafariZoneName:      db "SAFARIZONE@" ; "SAFARI ZONE@" ; unreferenced
 SeafoamIslandsName:  db "ZEESCHUIM<BSP>EILAND@" ; "SEAFOAM<BSP>ISLANDS@"
 PokemonMansionName:  db "#MON<BSP>MANSION@" ; "#MON<BSP>MANSION@" unreferenced
 CeruleanCaveName:    db "CERULEAN<BSP>GROT@" ; "CERULEAN<BSP>CAVE@" ; unreferenced

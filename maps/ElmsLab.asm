@@ -755,7 +755,7 @@ ReceivedStarterText:
 	text "<PLAYER> koos" ; "<PLAYER> received"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength MaxPokemonNameLength
-	text "!"
+	text "!" ; "!"
 	done
 
 ElmDirectionsText1:

@@ -90,7 +90,7 @@ TeacherColetteSeenText:
 	done
 
 TeacherColetteBeatenText:
-	text "Kyaaah!"
+	text "Kyaaah!" ; "Kyaaah!"
 	done
 
 TeacherColetteAfterBattleText:

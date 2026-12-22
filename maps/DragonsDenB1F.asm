@@ -163,7 +163,7 @@ DragonShrineRisingBadgeExplanationText:
 
 Text_ReceivedTM24: ; unreferenced
 	text "<PLAYER> ontving" ; "<PLAYER> received"
-	line "TM24."
+	line "TM24." ; "TM24."
 	done
 
 ClairText_DescribeDragonbreathDragonDen:
@@ -220,11 +220,11 @@ DragonShrineSignpostText:
 	line "draak-#MON die" ; "the dragon #MON"
 
 	para "vroeger leefden in" ; "said to have lived"
-	line "de DRAKENGROT." ; "in DRAGON'S DEN."
+	line "de DRAKENNEST." ; "in DRAGON'S DEN."
 	done
 
 RivalText_Training1:
-	text "…"
+	text "…" ; "…"
 	line "Wat? <PLAYER>?" ; "What? <PLAYER>?"
 
 	para "…Nee, ik ga niet" ; "…No, I won't"
@@ -244,9 +244,9 @@ RivalText_Training1:
 	done
 
 RivalText_Training2:
-	text "…"
+	text "…" ; "…"
 
-	para "Whew…"
+	para "Whew…" ; "Whew…"
 
 	para "Leer om mij uit de" ; "Learn to stay out"
 	line "weg te gaan…" ; "of my way…"

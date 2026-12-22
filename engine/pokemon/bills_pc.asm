@@ -2446,7 +2446,7 @@ BillsPC_ChangeBoxSubmenu:
 	db "OMSCH.@" ; "SWITCH@"
 	db "NAAM@" ; "NAME@"
 	db "DRUK@" ; "PRINT@"
-	db "ANNULEER@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 BillsPC_PlaceChooseABoxString:
 	ld de, .ChooseABox

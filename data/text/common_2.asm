@@ -1,6 +1,6 @@
 _CantSurfText::
 	text "Hier kun je geen" ; "You can't SURF"
-	line "SURF gebruiken." ; "here."
+	line "SURFEN gebruiken." ; "here."
 	prompt
 
 _AlreadySurfingText::
@@ -200,7 +200,7 @@ _FoundItemText::
 	text "<PLAYER> vond" ; "<PLAYER> found"
 	line "@"
 	text_ram wStringBuffer3 ; MaxLength MaxItemNameLength
-	text "!"
+	text "!" ; "!"
 	done
 
 _CantCarryItemText::

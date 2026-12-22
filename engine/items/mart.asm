@@ -772,7 +772,7 @@ MenuHeader_BuySell:
 	db 3 ; items
 	db "KOPEN@" ; "BUY@"
 	db "VERKOPEN@" ; "SELL@"
-	db "WEG@" ; "QUIT@"
+	db "STOP@" ; "QUIT@"
 
 MartThanksText:
 	text_far _MartThanksText
