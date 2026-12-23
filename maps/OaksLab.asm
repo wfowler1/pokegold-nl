@@ -184,7 +184,7 @@ OakYesKantoBadgesText:
 	line "geven." ; "for you."
 
 	para "Doe je best," ; "Keep trying hard,"
-	line "<PLAYER>!"
+	line "<PLAYER>!" ; "<PLAYER>!"
 	done
 
 OaksAssistant1Text:

@@ -85,7 +85,7 @@ BirdKeeperRoyBeatenText:
 
 BirdKeeperRoyAfterBattleText:
 	text "Je hebt #MON" ; "You have #MON"
-	line "die de VM VLIEG" ; "that know the HM"
+	line "die de VM VLIEGEN" ; "that know the HM"
 
 	para "kennen, toch?" ; "move FLY, don't"
 	line "Ik ben jaloers." ; "you? I envy you."

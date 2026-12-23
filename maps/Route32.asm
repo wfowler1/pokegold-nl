@@ -477,7 +477,7 @@ Route32CooltrainerMText_UnusedSproutTower:
 
 	para "Zo starten alle" ; "That's basic for"
 	line "trainers. Ga naar" ; "trainers. Go to"
-	cont "SPROUT-TOREN!" ; "SPROUT TOWER!"
+	cont "SPROUTTOREN!" ; "SPROUT TOWER!"
 	done
 
 Route32CooltrainerMText_VioletGym:
@@ -573,7 +573,7 @@ FisherRalph1SeenText:
 	text "Ik ben een goede" ; "I'm a good angler,"
 	line "visser, maar een" ; "but an even better"
 	cont "nog betere" ; "trainer!"
-	cont "trainer!"
+	cont "trainer!" ; "trainer!"
 	done
 
 FisherRalph1BeatenText:

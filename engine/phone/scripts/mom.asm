@@ -50,7 +50,7 @@ MomPhoneInTown:
 	getstring STRING_BUFFER_4, .text_sprout_tower
 	sjump MomPhoneLandmark
 .text_sprout_tower
-	db "SPROUT-TOREN@" ; "SPROUT TOWER@"
+	db "SPROUTTOREN@" ; "SPROUT TOWER@"
 
 .azalea
 	getstring STRING_BUFFER_4, .text_slowpoke_well

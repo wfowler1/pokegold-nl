@@ -90,12 +90,11 @@ EcruteakTinTowerEntranceSageBlocksRightMovement:
 	step_end
 
 EcruteakTinTowerEntranceSageText:
-	text "TINTOREN is ver-" ; "TIN TOWER is off"
-	line "boden toegang voor" ; "limits to anyone"
+	text "KLOKKENTOREN is" ; "TIN TOWER is off"
+	line "verboden toegang" ; "limits to anyone"
 
-	para "iedereen zonder" ; "without ECRUTEAK"
-	line "ECRUTEAK GYM-" ; "GYM's BADGE."
-	cont "BADGE." ; 
+	para "voor ieder zonder" ; "without ECRUTEAK"
+	line "ECRUTEAK-GYMBADGE." ; "GYM's BADGE."
 
 	para "Sorry, maar je" ; "Sorry, but you'll"
 	line "moet vertrekken." ; "have to leave."
@@ -116,15 +115,15 @@ EcruteakTinTowerEntranceSageText_GotFogBadge:
 	done
 
 EcruteakTinTowerEntranceWanderingSageText:
-	text "De TIN TOREN ver-" ; "The TIN TOWER up"
-	line "derop was gebouwd" ; "ahead was built"
+	text "De KLOKKENTOREN" ; "The TIN TOWER up"
+	line "werd gebouwd" ; "ahead was built"
 
 	para "als nest voor" ; "as a roost for"
 	line "vliegende #MON." ; "flying #MON."
 	done
 
 EcruteakTinTowerEntranceWanderingSageText_GotRainbowWing:
-	text "De TINTOREN" ; "The TIN TOWER"
+	text "De KLOKKENTOREN" ; "The TIN TOWER"
 	line "schudde! Een #-" ; "shook! A #MON"
 
 	para "MON moet zijn" ; "must have returned"
