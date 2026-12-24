@@ -532,7 +532,7 @@ CooltrainerfIreneSeenText:
 	done
 
 CooltrainerfIreneBeatenText:
-	text "IRENE: Ohhhh!"
+	text "IRENE: Ohhhh!" ; "IRENE: Ohhhh!"
 	line "Hij is te sterk!" ; "He's too strong!"
 	done
 

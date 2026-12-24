@@ -195,7 +195,7 @@ ClairText_GoToDragonsDen:
 
 	para "Achter deze GYM is" ; "Behind this GYM is"
 	line "een plek genaamd" ; "a place called"
-	cont "de DRAKENGROT." ; "DRAGON'S DEN."
+	cont "het DRAKENNEST." ; "DRAGON'S DEN."
 
 	para "Breng mij de" ; "Go and bring me"
 	line "DRAKENTAND, diep" ; "the DRAGON FANG"
@@ -231,9 +231,9 @@ ClairText_WhatsTheMatter:
 	done
 
 BlackthornGymClairText_Cheat:
-	text "CLAIR: Je bent" ; "CLAIR: You did"
-	line "niet in de DRAKEN-" ; "not get that at"
-	cont "GROT geweest." ; "DRAGON'S DEN."
+	text "CLAIR: Je vond dat" ; "CLAIR: You did"
+	line "niet in het" ; "not get that at"
+	cont "DRAKENNEST." ; "DRAGON'S DEN."
 
 	para "Probeer je nou" ; "Trying to cheat"
 	line "vals te spelen…" ; "like that…"
